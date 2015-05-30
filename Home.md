@@ -1,3 +1,3 @@
 Welcome to the dpm-is wiki!
 
-[Docs](./index.html)
+[Docs]./index.html
